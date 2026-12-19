@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 530" width="420" height="530" role="img" aria-label="Corol Living — Interior Architecture &amp; Modular">
+  <title>Corol Living — 04. Sage, Copper, Ivory &amp; Gold</title>
+  <g fill="none" stroke-linecap="butt" stroke-linejoin="miter">
+    <!-- Warm Ivory Vertical Axis & Modular Accent Squares -->
+    <line x1="205" y1="22"  x2="205" y2="338" stroke="#EEEEE1" stroke-width="5.5" />
+    <rect x="225" y="114" width="18" height="18" fill="#EEEEE1" stroke="none" />
+    <rect x="299" y="228" width="18" height="18" fill="#EEEEE1" stroke="none" />
+
+    <!-- Burnt Copper Horizontal & Inner Architectural Grid Lines -->
+    <line x1="60"  y1="180" x2="354" y2="180" stroke="#BC6643" stroke-width="6.5" />
+    <line x1="164" y1="138" x2="338" y2="138" stroke="#BC6643" stroke-width="6.0" />
+    <line x1="164" y1="222" x2="322" y2="222" stroke="#BC6643" stroke-width="6.0" />
+    <line x1="164" y1="114" x2="164" y2="246" stroke="#BC6643" stroke-width="5.5" />
+    <line x1="248" y1="36"  x2="248" y2="138" stroke="#BC6643" stroke-width="6.0" />
+    <line x1="248" y1="180" x2="248" y2="324" stroke="#BC6643" stroke-width="6.0" />
+    <line x1="322" y1="180" x2="322" y2="270" stroke="#BC6643" stroke-width="6.0" />
+
+    <!-- Muted Sage Green Circular C Arcs -->
+    <path d="M 294 94 A 118 118 0 1 0 294 266" stroke="#8E9D85" stroke-width="8.5" />
+    <path d="M 284 104 A 104 104 0 1 0 284 256" stroke="#8E9D85" stroke-width="6.5" />
+    <path d="M 205 62 A 84 118 0 0 0 205 298" stroke="#8E9D85" stroke-width="5.0" />
+    <line x1="294" y1="94"  x2="270" y2="118" stroke="#8E9D85" stroke-width="7.0" />
+    <line x1="294" y1="266" x2="270" y2="242" stroke="#8E9D85" stroke-width="7.0" />
+  </g>
+
+  <!-- Crisp Typography -->
+  <text x="210" y="426" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="76" font-weight="700" letter-spacing="8" fill="#FBF6E9">COROL</text>
+  <text x="210" y="472" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif"
+        font-size="30" font-weight="600" letter-spacing="15" fill="#C1AA7A">LIVING</text>
+  <text x="210" y="506" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif"
+        font-size="11.5" font-weight="500" letter-spacing="3.2" fill="#EFECE2">INTERIOR ARCHITECTURE &#x2022; MODULAR</text>
+</svg>

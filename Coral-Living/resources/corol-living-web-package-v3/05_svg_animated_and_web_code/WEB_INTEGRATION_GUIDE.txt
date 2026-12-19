@@ -1,0 +1,57 @@
+COROL LIVING — FINAL WEB LOGO PACKAGE (04. SAGE, COPPER, IVORY & GOLD)
+======================================================================
+
+EXACT BRAND PALETTE (Matched to 04. Sage, Copper, Ivory & Gold)
+---------------------------------------------------------------
+* Circular C Arcs (Muted Sage Green):     #8E9D85  |  RGB(142, 157, 133)
+* Horizontal Grid (Burnt Copper):         #BC6643  |  RGB(188, 102, 67)
+* Axis & Squares (Warm Ivory):            #EEEEE1  |  RGB(238, 238, 225)
+* Bold "COROL" (Crisp Warm Ivory):        #FBF6E9  |  RGB(251, 246, 233)
+* "LIVING" (Brushed Antique Gold):        #C1AA7A  |  RGB(193, 170, 122)
+* Tagline (Crisp Ivory):                  #EFECE2  |  RGB(239, 236, 226)
+* Warm Dark Background (Espresso):        #141210  |  RGB(20, 18, 16)
+
+1. HOMEPAGE HERO NAVBAR — DROP-IN HTML & CSS
+--------------------------------------------
+Use `01_homepage_hero_transparent/corol-living-hero-stacked-web-h240.webp` (or `.png` fallback),
+or `corol-living-hero-stacked-shadow-h240.png` if you want subtle extra separation over lighter curtain folds.
+
+<a href="/" class="brand-logo" aria-label="Corol Living Home">
+  <picture>
+    <source srcset="/assets/corol-living-hero-stacked-web-h240.webp" type="image/webp">
+    <img src="/assets/corol-living-hero-stacked-web-h240.png"
+         alt="Corol Living — Interior Architecture &amp; Modular"
+         class="hero-logo-img" />
+  </picture>
+</a>
+
+<style>
+  .hero-logo-img {
+    height: 112px;        /* Retina-sharp 2x scaling from 240px source */
+    width: auto;
+    display: block;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
+  }
+  @media (max-width: 768px) {
+    .hero-logo-img { height: 76px; }
+  }
+</style>
+
+2. FAVICONS & SOCIAL PREVIEW — PASTE INTO <head>
+------------------------------------------------
+Copy all files from `04_favicons_and_app_icons/` and `02_footer_and_social_dark/corol-living-og-banner-1200x630.png`
+into your Firebase `public/` root folder, then add:
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-180x180.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#141210">
+<meta property="og:title" content="Corol Living — Interior Architecture &amp; Modular">
+<meta property="og:image" content="/corol-living-og-banner-1200x630.png">
+
+3. COMPANION LIGHT-BACKGROUND LOGO
+----------------------------------
+For white sections, PDF quotations, invoices, and email signatures on light backgrounds,
+use the files in `03_light_sections_and_print/` (uses Deep Charcoal #2B302C for COROL so it stays sharp on white).

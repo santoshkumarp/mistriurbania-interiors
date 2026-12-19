@@ -1,0 +1,339 @@
+.banner{
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),url(source/hero-background.jpeg);
+
+}
+
+
+
+.m1{
+    padding: 50px;
+    text-align: center;
+}
+.t1 h1{
+    font-size: 45px;
+    margin: 0 0 50px 0;
+}
+.d1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.d1 div{
+    width: 150px;
+}
+
+
+
+.m2{
+    padding: 50px;
+    text-align: center;
+}
+.t2 h1{
+    width: 100%;
+    margin: 25px 0 40px 0;
+    font-size: 45px;
+}
+.d2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.d2 div{
+    width: 600px;
+    text-align: left;
+}
+.d2 div a{
+    text-decoration: none;
+    color: black;
+}
+.d2 div img{
+    border-radius: 5px;
+    display: block;
+    margin: 0 0 20px 0;
+}
+.d2 div p{
+    margin: 20px 0 30px 0;
+    font-size: 16px;
+}
+
+
+
+
+.m3{
+    padding: 25px;
+    margin: 100px 0 100px 0;
+}
+.d3{
+    display: flex;
+    justify-content: space-evenly;
+}
+.d3 div{
+    width: 600px;
+    overflow: hidden;
+}
+.d3 div h1{
+    font-size: 45px;
+}
+.d3 div p{
+    margin: 20px 0 30px 0;
+    font-size: 20px;
+}
+.d3 div a{
+   text-decoration: none;
+   color: black;
+}
+.d3 div img{
+    border-radius: 5px;
+    display: block;
+}
+
+
+
+.m4{
+    padding: 50px;
+    text-align: center;
+}
+.t4 h1{
+    font-size: 45px;
+    margin: 0 0 50px 0;
+}
+.d4{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.d4 div{
+    width: 150px;
+    font-size: 14px;
+}
+
+
+
+.m5{
+    padding: 50px;
+    text-align: center;
+}
+.t5 h1{
+    font-size: 45px;
+}
+.t5 p{
+    font-size: 25px;
+    margin: 0 0 25px 0;
+}
+.d5{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.reviews-section {
+    padding: 50px;
+    text-align: center;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.review-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.review-photo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+}
+
+.review-info {
+    flex-grow: 1;
+}
+
+.review-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+    color: #333;
+}
+
+.review-loc {
+    font-size: 14px;
+    color: #777;
+}
+
+.review-stars {
+    color: #fbbc05;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.review-text {
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444;
+    flex-grow: 1;
+}
+
+
+
+.t6{
+    text-align: center;
+}
+.t6 h1{
+    font-size: 45px;
+}
+.d6{
+    width: 500px;
+    height: 150px;
+    margin: auto;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+#img-bk{
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: .5s;
+    height: 150px;
+    margin: auto;
+    background-color: #eb595f;
+    z-index: -1;
+}
+area{
+    cursor: pointer;
+}
+.d6-2{
+    width: 100%;
+    text-align: center;
+    margin: 0px 0 40px 0;
+}
+.d6-2 h1{
+    margin: 0 0 10px 0;
+    font-size: 40px;
+}
+.d6-2 p{
+    font-size: 25px;
+}
+.d6-3{
+    width: 100%;
+    height: 500px;
+}
+
+
+
+.slider{
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.5), 0 1px 4px rgba(0, 0, 0, 0.5);
+    margin: auto;
+    margin-bottom: 100px;
+    width: 800px;
+    height: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.slide{
+    width: 800px;
+    height: 500px;
+    display: flex;
+}
+.slide input{
+    display: none;
+}
+.imgs{
+    transition: 2s;
+}
+.imgs img{
+    width: 800px;
+    height: 500px;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .d5 {
+        flex-direction: column;
+    }
+
+ .m1, .m4 {
+ flex-direction: column;
+ align-items: center;
+ }
+
+ .d1 div, .d4 div {
+ width: 80%;
+ margin-bottom: 20px;
+ }
+
+ .m2, .m3 {
+ flex-direction: column;
+ align-items: center;
+ }
+
+ .d2 div, .d3 div {
+ width: 90%;
+ text-align: center;
+ margin-bottom: 30px;
+ }
+
+ .d2 div img, .d3 div img {
+ margin: 0 auto 20px auto;
+ }
+
+ .d2 div p, .d3 div p {
+ text-align: center;
+ }
+
+ .reviews-section {
+        padding: 20px;
+    }
+
+ .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .review-card {
+        padding: 15px;
+    }
+
+    .review-name {
+        font-size: 18px;
+    }
+
+    .review-text {
+        font-size: 14px;
+    }
+
+ /* Ensure images scale down without losing quality */
+ img {
+ max-width: 100%;
+ height: auto;
+ }
+
+ /* Adjustments for the slider */
+    .slider {
+        width: 90%; /* Increase slider width */
+        height: auto; /* Auto height */
+    }
+    .imgs img {
+        width: 100%; /* Image takes full width of container */
+        height: auto; /* Auto height */
+    }
+}
